@@ -1,0 +1,39 @@
+
+name: fungipies
+description: "Aplicación FungiPies para el análisis de imágenes de infecciones fúngicas."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^5.0.0
+  firebase_auth: ^7.0.0
+
+  # Selección de imágenes
+  image_picker: ^1.2.4
+  tflite_flutter: ^0.12.1
+  image: ^4.12.0
+  cloud_firestore: ^7.0.0
+  supabase_flutter: ^2.18.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Modelo de inteligencia artificial
+  assets:
+    - assets/models/modelo_hongos_fp16.tflite

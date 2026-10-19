@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "405424637890",
+    "project_id": "fungipies",
+    "storage_bucket": "fungipies.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405424637890:android:99d900e225b5f85296b85b",
+        "android_client_info": {
+          "package_name": "com.example.fungipies"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArA0CoQ6Eze7IUnKA8yRz2PIUY9Qoh4HE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
